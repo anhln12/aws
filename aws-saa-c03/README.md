@@ -1,4 +1,7 @@
 1. Cấu trúc chi tiết cho từng domain SAA-C03
+
+**Đề thi bao gồm 65 câu hỏi, 130 phút làm bài, điểm đỗ: 720/1000**
+
 * Security, Compliance, and Identity: Khoảng 30%
 * Design Resilient Architectures: Khoảng 20%
 * Design High-Performing Architectures: khoảng 24%
